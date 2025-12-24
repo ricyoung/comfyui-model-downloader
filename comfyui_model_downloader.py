@@ -6,7 +6,7 @@ Downloads all models required by ComfyUI's built-in workflow templates.
 Uses HuggingFace's hf_transfer for fast parallel downloads.
 
 Author: Richard Young <richard@deepneuro.ai>
-Repository: https://github.com/YOUR_USERNAME/comfyui-model-downloader
+Repository: https://github.com/ricyoung/comfyui-model-downloader
 License: MIT
 
 Usage:

@@ -16,7 +16,7 @@ Fast bulk downloader for ComfyUI workflow template models. Downloads all models 
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/comfyui-model-downloader.git
+git clone https://github.com/ricyoung/comfyui-model-downloader.git
 cd comfyui-model-downloader
 
 # Install dependencies
